@@ -97,7 +97,7 @@ No shared material is used in this project.
 
 # Source Code Organization
 
-Buildroot will be added as a submodule to the application repository https://github.com/cu-ecen-aeld/final-project-ahmedwefky.
+Buildroot will be added as a submodule to the application repository https://github.com/ahmedwefky/final-project-ahmedwefky.
 
 # Schedule Page
 
