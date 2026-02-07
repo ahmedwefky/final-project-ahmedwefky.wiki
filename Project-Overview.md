@@ -5,8 +5,8 @@ TBD: Add your project overview, including goals and motivation. Include at least
 ```mermaid
 graph TD
     subgraph "External Hardware"
-        BTN[Push Button] -- "Rising Edge (IRQ)" --> GPIO27
-        LED[LED Indicator] <-- "On/Off Signal" -- GPIO17
+        BTN[Push Button]
+        LED[LED Indicator]
     end
 
     subgraph "Raspberry Pi 4B (Buildroot Linux)"
@@ -16,6 +16,10 @@ graph TD
             K_TIMER[High-Res Kernel Timer]
             
             DRIVER[Reflex Device Driver<br/>(miscdevice)]
+            
+            %% Define GPIO Nodes inside Kernel Space
+            GPIO17[GPIO 17 Output]
+            GPIO27[GPIO 27 Input]
             
             GPIO27 --> GPIO_H
             GPIO_H --> IRQ_H
@@ -47,6 +51,10 @@ graph TD
         MQTT_LIB -- "TCP/IP (Port 1883)" --> CLOUD
         DEV_PC -- "Signed .swu Update" --> SW_AGENT
     end
+
+    %% Hardware Connections (Defined last to fix layout)
+    BTN -- "Rising Edge (IRQ)" --> GPIO27
+    GPIO17 -- "On/Off Signal" --> LED
 ```
 
 
