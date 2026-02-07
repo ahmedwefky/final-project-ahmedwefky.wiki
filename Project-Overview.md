@@ -85,7 +85,7 @@ Buildroot
 
 # Previously Discussed Content
 
-I will not use any modules from previous assignments like aesdsocket or aesdchar.
+I will not use any modules from previous assignments.
 
 # New Content
 
