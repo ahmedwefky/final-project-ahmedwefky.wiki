@@ -2,7 +2,6 @@
 
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
 
-```mermaid
 graph TD
     subgraph "External Hardware"
         BTN[Push Button]
@@ -15,7 +14,7 @@ graph TD
             IRQ_H[IRQ Handler]
             K_TIMER[High-Res Kernel Timer]
             
-            DRIVER[Reflex Device Driver<br/>(miscdevice)]
+            DRIVER["Reflex Device Driver<br/>(miscdevice)"]
             
             %% Define GPIO Nodes inside Kernel Space
             GPIO17[GPIO 17 Output]
@@ -38,7 +37,7 @@ graph TD
         end
         
         subgraph "Storage"
-            PUB_KEY[Public Key<br/>(public.pem)]
+            PUB_KEY["Public Key<br/>(public.pem)"]
         end
         
         SW_AGENT -- "Verify Signature" --> PUB_KEY
@@ -46,16 +45,15 @@ graph TD
 
     subgraph "Cloud / Remote"
         CLOUD[ThingSpeak MQTT Broker]
-        DEV_PC[Developer PC<br/>(Buildroot + Private Key)]
+        DEV_PC["Developer PC<br/>(Buildroot + Private Key)"]
         
         MQTT_LIB -- "TCP/IP (Port 1883)" --> CLOUD
         DEV_PC -- "Signed .swu Update" --> SW_AGENT
     end
 
-    %% Hardware Connections (Defined last to fix layout)
+    %% Hardware Connections
     BTN -- "Rising Edge (IRQ)" --> GPIO27
     GPIO17 -- "On/Off Signal" --> LED
-```
 
 
 A new application will be added to the buildroot linux image. The application is called reaction measurement app. It measures the user reaction time in microseconds. The user application waits a random time, then writes to the device driver so the kernel driver turns on an external GPIO LED. The user presses an external button so the kernel device driver turns off the LED and calculates the delta time. The user app connects to ThingSpeak via MQTT and publishes the time delta. A live graph can be viewed on the ThingSpeak dashboard.
