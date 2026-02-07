@@ -1,6 +1,20 @@
 # Overview
 
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+A new application will be added to a RPI 4 buildroot linux image. The application is called reaction measurement app. It measures the user reaction time in microseconds. The user application waits a random time, then writes to the device driver so the kernel driver turns on an external GPIO LED. The user presses an external button so the kernel device driver turns off the LED and calculates the delta time. The user app connects to ThingSpeak via MQTT and publishes the time delta. A live graph can be viewed on the ThingSpeak dashboard.
+
+## Motivation
+
+The primary motivation behind this project is to demonstrate a complete Embedded Linux device lifecycle. This project also includes cloud connectivity through communications with ThingSpeak platform. It also addresses the secure remote signed Over-The-Air (OTA) updates.
+
+## Goals
+
+### Implement a custom Linux Kernel Module (LKM) to handle hardware interrupts and measure time deltas in kernel space.
+### Demonstrate efficient process scheduling by putting the user-space application to sleep until hardware events occur.
+### Utilize the MQTT protocol to offload local sensor data (reaction times) to the (ThingSpeak) cloud for visualization and analysis.
+### Implement a secure software supply chain using Buildroot and SWUpdate, ensuring that only cryptographically signed update artifacts can be installed on the device.
+
+## System Architecture & Hardware Interactions
+The following diagram illustrates the data flow from the physical button press, through the kernel driver, up to the user application, and finally to the cloud.
 
 ```mermaid
 graph TD
@@ -56,8 +70,6 @@ graph TD
     BTN -- "Rising Edge (IRQ)" --> GPIO27
     GPIO17 -- "On/Off Signal" --> LED
 ```
-
-A new application will be added to the buildroot linux image. The application is called reaction measurement app. It measures the user reaction time in microseconds. The user application waits a random time, then writes to the device driver so the kernel driver turns on an external GPIO LED. The user presses an external button so the kernel device driver turns off the LED and calculates the delta time. The user app connects to ThingSpeak via MQTT and publishes the time delta. A live graph can be viewed on the ThingSpeak dashboard.
 
 # Target Build System
 
