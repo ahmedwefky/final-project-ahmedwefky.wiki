@@ -29,7 +29,7 @@ graph TD
             IRQ_H[IRQ Handler]
             K_TIMER[High-Res Kernel Timer]
             
-            DRIVER["Reflex Device Driver<br/>(miscdevice)"]
+            DRIVER["React Device Driver<br/>(miscdevice)"]
             
             %% Define GPIO Nodes inside Kernel Space
             GPIO17[GPIO 17 Output]
@@ -42,7 +42,7 @@ graph TD
         end
 
         subgraph "User Space"
-            APP[Reflex Game App]
+            APP[React App]
             MQTT_LIB[Paho MQTT Lib]
             SW_AGENT[SWUpdate Agent]
             
