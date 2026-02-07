@@ -101,4 +101,4 @@ Buildroot will be added as a submodule to the application repository https://git
 
 # Schedule Page
 
-https://github.com/cu-ecen-aeld/final-project-ahmedwefky/wiki/Project-Overview
+https://github.com/users/ahmedwefky/projects/3
