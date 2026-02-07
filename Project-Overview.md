@@ -13,7 +13,7 @@ The primary motivation behind this project is to demonstrate a complete Embedded
 3. Utilize the MQTT protocol to offload local sensor data (reaction times) to the (ThingSpeak) cloud for visualization and analysis.
 4. Implement a secure software supply chain using Buildroot and SWUpdate, ensuring that only cryptographically signed update artifacts can be installed on the device.
 
-## System Architecture & Hardware Interactions
+## System Architecture
 The following diagram illustrates the data flow from the physical button press, through the kernel driver, up to the user application, and finally to the cloud.
 
 ```mermaid
