@@ -8,10 +8,10 @@ The primary motivation behind this project is to demonstrate a complete Embedded
 
 ## Goals
 
-### Implement a custom Linux Kernel Module (LKM) to handle hardware interrupts and measure time deltas in kernel space.
-### Demonstrate efficient process scheduling by putting the user-space application to sleep until hardware events occur.
-### Utilize the MQTT protocol to offload local sensor data (reaction times) to the (ThingSpeak) cloud for visualization and analysis.
-### Implement a secure software supply chain using Buildroot and SWUpdate, ensuring that only cryptographically signed update artifacts can be installed on the device.
+1. Implement a custom Linux Kernel Module (LKM) to handle hardware interrupts and measure time deltas in kernel space.
+2. Demonstrate efficient process scheduling by putting the user-space application to sleep until hardware events occur.
+3. Utilize the MQTT protocol to offload local sensor data (reaction times) to the (ThingSpeak) cloud for visualization and analysis.
+4. Implement a secure software supply chain using Buildroot and SWUpdate, ensuring that only cryptographically signed update artifacts can be installed on the device.
 
 ## System Architecture & Hardware Interactions
 The following diagram illustrates the data flow from the physical button press, through the kernel driver, up to the user application, and finally to the cloud.
