@@ -99,6 +99,10 @@ No shared material is used in this project.
 
 Buildroot will be added as a submodule to the application repository https://github.com/ahmedwefky/final-project-ahmedwefky.
 
+# Project members
+
+Ahmed Wefky
+
 # Schedule Page
 
 https://github.com/users/ahmedwefky/projects/3
