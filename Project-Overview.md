@@ -86,7 +86,11 @@ I will use my own Raspberry pi 4B board.
 
 # Previously Discussed Content
 
-I will not use any modules from previous assignments.
+1. Linux kernel module development
+2. Character device drivers
+3. Blocking I/O using wait queues
+4. User-space and kernel-space communication
+5. Cross-compilation using Buildroot
 
 # New Content
 
