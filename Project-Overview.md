@@ -81,8 +81,8 @@ I will use my own Raspberry pi 4B board.
 
 # Open Source Projects Used
 
-Buildroot
-MQTT
+1. Buildroot
+2. MQTT
 
 # Previously Discussed Content
 
