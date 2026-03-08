@@ -1,16 +1,16 @@
 # Overview
 
-A new application will be added to a RPI 4 buildroot linux image. The application is called reaction measurement app. It measures the user reaction time in nanoseconds. The user application waits a random time, then writes to the device driver so the kernel driver turns on an external GPIO LED. The user presses an external button so the kernel device driver turns off the LED and calculates the delta time. The user app connects to ThingSpeak via MQTT and publishes the time delta. A live graph can be viewed on the ThingSpeak dashboard.
+A new application will be added to a RPI 4 buildroot linux image. The application is called reaction measurement app. It measures the user reaction time in nanoseconds. The user application waits a random time, then writes to the device driver so the kernel driver turns on an external GPIO LED. The user presses an external button so the kernel device driver turns off the LED and calculates the delta time. The user app connects to Adafruit IO via MQTT and publishes the time delta. A live graph can be viewed on the Adafruit IO dashboard.
 
 ## Motivation
 
-The primary motivation behind this project is to demonstrate a complete Embedded Linux device lifecycle. This project also includes cloud connectivity through communications with ThingSpeak platform. It also addresses the secure remote signed Over-The-Air (OTA) updates.
+The primary motivation behind this project is to demonstrate a complete Embedded Linux device lifecycle. This project also includes cloud connectivity through communications with Adafruit IO platform. It also addresses the secure remote signed Over-The-Air (OTA) updates.
 
 ## Goals
 
 1. Implement a custom Linux Kernel Module (LKM) to handle hardware interrupts and measure time deltas in kernel space.
 2. Demonstrate efficient process scheduling by putting the user-space application to sleep until hardware events occur.
-3. Utilize the MQTT protocol to offload local sensor data (reaction times) to the (ThingSpeak) cloud for visualization and analysis.
+3. Utilize the MQTT protocol to offload local sensor data (reaction times) to the (Adafruit IO) cloud for visualization and analysis.
 4. Implement a secure software supply chain using Buildroot and SWUpdate, ensuring that only cryptographically signed update artifacts can be installed on the device.
 
 ## System Architecture
@@ -59,7 +59,7 @@ graph TD
     end
 
     subgraph "Cloud / Remote"
-        CLOUD[ThingSpeak MQTT Broker]
+        CLOUD[Adafruit IO MQTT Broker]
         DEV_PC["Developer PC<br/>(Buildroot + Private Key)"]
         
         MQTT_LIB -- "TCP/IP (Port 1883)" --> CLOUD
