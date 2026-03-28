@@ -4,7 +4,7 @@ A new application will be added to a RPI 4 buildroot linux image. The applicatio
 
 ## Motivation
 
-The primary motivation behind this project is to demonstrate a complete Embedded Linux device lifecycle. This project also includes cloud connectivity through communications with Adafruit IO platform. It also addresses the secure remote signed Over-The-Air (OTA) updates.
+The primary motivation behind this project is to demonstrate a complete Embedded Linux device lifecycle. This project also includes cloud connectivity through communications with Adafruit IO platform using MQTT. It also addresses the secure remote signed Over-The-Air (OTA) updates.
 
 ## Goals
 
