@@ -83,6 +83,7 @@ I will use my own Raspberry pi 4B board.
 
 1. Buildroot https://github.com/buildroot/buildroot.
 2. MQTT https://github.com/eclipse/paho.mqtt.c.
+3. UBoot https://github.com/u-boot/u-boot
 
 # Previously Discussed Content
 
