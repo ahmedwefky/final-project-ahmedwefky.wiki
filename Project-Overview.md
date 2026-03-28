@@ -81,8 +81,8 @@ I will use my own Raspberry pi 4B board.
 
 # Open Source Projects Used
 
-1. Buildroot
-2. MQTT
+1. Buildroot https://github.com/buildroot/buildroot.
+2. MQTT https://github.com/eclipse/paho.mqtt.c.
 
 # Previously Discussed Content
 
