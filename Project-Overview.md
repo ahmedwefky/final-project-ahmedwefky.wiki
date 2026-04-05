@@ -77,7 +77,7 @@ I will use buildroot to build the Linux image for the target HW.
 
 # Hardware Platform
 
-I will use my own Raspberry pi 4B board.
+I will use my own Raspberry pi 0 w board.
 
 # Open Source Projects Used
 
