@@ -23,7 +23,7 @@ graph TD
         LED[LED Indicator]
     end
 
-    subgraph "Raspberry Pi 4B (Buildroot Linux)"
+    subgraph "Raspberry Pi 0 w (Buildroot Linux)"
         subgraph "Kernel Space"
             GPIO_H[GPIO Subsystem]
             IRQ_H[IRQ Handler]
