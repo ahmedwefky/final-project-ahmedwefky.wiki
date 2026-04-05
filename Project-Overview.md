@@ -1,6 +1,6 @@
 # Overview
 
-A new application will be added to a RPI 4 buildroot linux image. The application is called reaction time measurement app. It measures the user reaction time in nanoseconds. The user application waits a random time, then writes to the device driver so the kernel driver turns on an external GPIO LED. The user presses an external button so the kernel device driver turns off the LED and calculates the delta time. The user app connects to Adafruit IO via MQTT and publishes the time delta. A live graph can be viewed on the Adafruit IO dashboard.
+A new application will be added to a RPI zero w buildroot linux image. The application is called reaction time measurement app. It measures the user reaction time in nanoseconds. The user application waits a random time, then writes to the device driver so the kernel driver turns on an external GPIO LED. The user presses an external button so the kernel device driver turns off the LED and calculates the delta time. The user app connects to Adafruit IO via MQTT and publishes the time delta. A live graph can be viewed on the Adafruit IO dashboard.
 
 ## Motivation
 
