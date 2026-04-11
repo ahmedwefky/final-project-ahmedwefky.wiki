@@ -71,6 +71,8 @@ graph TD
     GPIO17 -- "On/Off Signal" --> LED
 ```
 
+The following photo shows the Raspberry pi zero W connected to the push button and the LED.
+
 ![20260411_113252](https://github.com/user-attachments/assets/ef99abfa-04fe-4519-88fb-2ad220f36f6c)
 
 
