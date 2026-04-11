@@ -5,7 +5,7 @@ This page provide's an overview of <studentname's> contribution to the AESD Fina
 
 # Video Outline
 
-See <TODO: insert link to video>
+See https://youtu.be/csP1FyOuTmw
 
 The video demonstrates:
 
