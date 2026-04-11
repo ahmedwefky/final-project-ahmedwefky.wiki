@@ -73,8 +73,7 @@ graph TD
 
 The following photo shows the Raspberry pi zero W connected to the push button and the LED.
 
-
-
+![20260411_113252](https://github.com/user-attachments/assets/82b35bc7-23b1-4934-903d-ddf259545f42)
 
 
 # Target Build System
