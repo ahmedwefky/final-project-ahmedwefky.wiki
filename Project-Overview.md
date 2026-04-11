@@ -71,6 +71,10 @@ graph TD
     GPIO17 -- "On/Off Signal" --> LED
 ```
 
+![20260411_113252](https://github.com/user-attachments/assets/ef99abfa-04fe-4519-88fb-2ad220f36f6c)
+
+
+
 # Target Build System
 
 I will use buildroot to build the Linux image for the target HW.
